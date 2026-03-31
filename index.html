@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap101</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+</head>
+
+<body class="bg-dark">
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <img src="assets\svgs\airplane.svg" width="50" height="50" alt="" srcset="">
+            <a class="navbar-brand" href="#">Travel With Kiragu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <form class="d-flex" role="search">
+                <input class="form-control me-2 rounded-5" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn btn-outline-success rounded-5" type="submit">Search</button>
+            </form>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav  w-100 d-flex justify-content-end">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-dark" href="#">Explore</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-dark" href="#">Book NOW</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+    <!-- TITLE,DESCRIPTION, CAROUSEL -->
+
+
+    <!-- home section -->
+    <div class="card text-bg-dark">
+        <img src="assets\images\pexels-rpnickson-2559941.jpg" class="card-img" alt="Background image">
+        <div class="card-img-overlay d-flex flex-column justify-content-center align-items-center">
+            <h5 class="card-title fw-bold">Travel With Kiragu!</h5>
+            <p class="card-text">Welcome to Travel with Kiragu, A website designed to help its users find Vacation sites
+                and travel places.</p>
+                <p class="card-text fw-bold">Click below to Book your paradise!</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+    </div>
+
+
+
+
+
+
+    <section class="container my-2 py-4">
+        <!-- basic -->
+        <h1 class="text-white fw-bold display-2 text-center">Available Holiday Resorts;</h1>
+    </section>
+    <div class="container my-5 py-3 d-flex gap-5">
+        <div class="card text-bg-white mb-3 rounded-5" style="max-width: 20rem;">
+            <div class="card-header text-center fw-bold fs-4">Mombasa</div>
+            <div class="card-body">
+                <h5 class="card-title display-6 text-center fw-bold py-4">100$</h5>
+                <img class="w-100" src="assets\images\pexels-salim-kombo-105197216-9499540.jpg" alt="" srcset="">
+                <p class="card-text fs-5 text-center">Mombasa is the pride of kenya mainly consisting of sandy beaches and beautiful views.</p>
+                <button type="button" class="btn btn-outline-dark w-100 rounded-5 fs-4 my-4">Book Now</button>
+            </div>
+        </div>
+        <!-- standard -->
+        <div class="card text-bg-success mb-3 rounded-5" style="max-width: 28rem;">
+            <div class="card-header text-center fw-bold fs-4">Turks and Caicos</div>
+            <div class="card-body">
+                <h5 class="card-title display-6 text-center fw-bold py-4">200$</h5>
+                <img class="w-100" src="assets\images\pexels-mark-direen-622749-33732035.jpg" alt="" srcset="">
+                <p class="card-text fs-5 text-center">Turks and Caicos is a very popular region along with the Maldives. Highly recommended.</p>
+                <button type="button" class="btn btn-outline-dark w-100 rounded-5 fs-4 my-4">Book Now</button>
+            </div>
+        </div>
+        <!-- premium -->
+        <div class="card text-bg-warning mb-3 rounded-5" style="max-width: 20rem;">
+            <div class="card-header text-center fw-bold fs-4">Fiji</div>
+            <div class="card-body">
+                <h5 class="card-title display-6 text-center fw-bold py-4">500$</h5>
+                <img class="w-100" src="assets\images\pexels-carl-emil-jorgensen-770124377-33218518.jpg" alt="" srcset="">
+                <p class="card-text fs-5 text-center">Fiji is popular among Rugby players. It is also filled with a majority of natural beauty!</p>
+                <button type="button" class="btn btn-outline-dark w-100 rounded-5 fs-4 my-4">Book Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- contact secrion -->
+    <form class="container my-4">
+        <div class="text-warning fs-2 fw-bold">Talk To Us</div>
+        <div class="mb-3 text-white">
+            <label for="exampleInputEmail1" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <div id="emailHelp" class="form-text text-white">We'll never share your email with anyone else.</div>
+        </div>
+        <div class="mb-3 text-white">
+            <label for="exampleInputPassword1" class="form-label">Password</label>
+            <input type="password" class="form-control" id="exampleInputPassword1">
+        </div>
+        <div class="mb-3 form-check text-white">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+        </div>
+        <button type="submit" class="btn btn-lg rounded-5 btn-outline-warning">Submit</button>
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
